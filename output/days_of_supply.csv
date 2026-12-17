@@ -1,0 +1,49 @@
+sku,style,style_name,colour,size,category,season,qty_7d,qty_30d,avg_daily_30d,trend_pct,stock_qty,pending_qty,days_of_supply,days_incl_pending,stock_status
+DW-TSH-BLK-S,DW-TSH,Cotton T-Shirt,BLK,S,Men,All,18,71,2.37,9.0,18,0,7.6,7.6,3 Low
+DW-TSH-BLK-M,DW-TSH,Cotton T-Shirt,BLK,M,Men,All,39,190,6.33,-12.0,103,0,16.3,16.3,4 Healthy
+DW-TSH-BLK-L,DW-TSH,Cotton T-Shirt,BLK,L,Men,All,21,122,4.07,-26.0,242,0,59.5,59.5,5 Excess
+DW-TSH-BLK-XL,DW-TSH,Cotton T-Shirt,BLK,XL,Men,All,15,94,3.13,-32.0,0,0,0.0,0.0,1 Out of stock
+DW-TSH-WHT-S,DW-TSH,Cotton T-Shirt,WHT,S,Men,All,12,57,1.9,-10.0,36,0,18.9,18.9,4 Healthy
+DW-TSH-WHT-M,DW-TSH,Cotton T-Shirt,WHT,M,Men,All,0,0,0.0,,85,150,,,6 No sales
+DW-TSH-WHT-L,DW-TSH,Cotton T-Shirt,WHT,L,Men,All,20,130,4.33,-34.0,9,0,2.1,2.1,2 Under 7 days
+DW-TSH-WHT-XL,DW-TSH,Cotton T-Shirt,WHT,XL,Men,All,19,97,3.23,-16.0,272,0,84.2,84.2,5 Excess
+DW-POLO-NVY-S,DW-POLO,Polo T-Shirt,NVY,S,Men,All,4,18,0.6,-5.0,1,0,1.7,1.7,2 Under 7 days
+DW-POLO-NVY-M,DW-POLO,Polo T-Shirt,NVY,M,Men,All,19,73,2.43,12.0,5,0,2.1,2.1,2 Under 7 days
+DW-POLO-NVY-L,DW-POLO,Polo T-Shirt,NVY,L,Men,All,14,85,2.83,-29.0,86,0,30.4,30.4,4 Healthy
+DW-POLO-NVY-XL,DW-POLO,Polo T-Shirt,NVY,XL,Men,All,9,31,1.03,24.0,2,200,1.9,196.1,2 Under 7 days
+DW-POLO-OLV-S,DW-POLO,Polo T-Shirt,OLV,S,Men,All,10,33,1.1,30.0,39,0,35.5,35.5,4 Healthy
+DW-POLO-OLV-M,DW-POLO,Polo T-Shirt,OLV,M,Men,All,34,109,3.63,34.0,81,400,22.3,132.5,4 Healthy
+DW-POLO-OLV-L,DW-POLO,Polo T-Shirt,OLV,L,Men,All,23,82,2.73,20.0,0,0,0.0,0.0,1 Out of stock
+DW-POLO-OLV-XL,DW-POLO,Polo T-Shirt,OLV,XL,Men,All,12,32,1.07,61.0,6,150,5.6,145.8,2 Under 7 days
+DW-TRK-BLK-S,DW-TRK,Track Pants,BLK,S,Men,Winter,17,62,2.07,18.0,318,0,153.6,153.6,5 Excess
+DW-TRK-BLK-M,DW-TRK,Track Pants,BLK,M,Men,Winter,60,225,7.5,14.0,263,0,35.1,35.1,4 Healthy
+DW-TRK-BLK-L,DW-TRK,Track Pants,BLK,L,Men,Winter,37,160,5.33,-1.0,125,250,23.5,70.4,4 Healthy
+DW-TRK-BLK-XL,DW-TRK,Track Pants,BLK,XL,Men,Winter,30,99,3.3,30.0,36,0,10.9,10.9,3 Low
+DW-TRK-GRY-S,DW-TRK,Track Pants,GRY,S,Men,Winter,16,45,1.5,52.0,281,250,187.3,354.0,5 Excess
+DW-TRK-GRY-M,DW-TRK,Track Pants,GRY,M,Men,Winter,43,150,5.0,23.0,74,0,14.8,14.8,3 Low
+DW-TRK-GRY-L,DW-TRK,Track Pants,GRY,L,Men,Winter,28,93,3.1,29.0,152,0,49.0,49.0,5 Excess
+DW-TRK-GRY-XL,DW-TRK,Track Pants,GRY,XL,Men,Winter,20,72,2.4,19.0,25,300,10.4,135.4,3 Low
+DW-HOOD-MRN-S,DW-HOOD,Fleece Hoodie,MRN,S,Men,Winter,7,38,1.27,-21.0,16,0,12.6,12.6,3 Low
+DW-HOOD-MRN-M,DW-HOOD,Fleece Hoodie,MRN,M,Men,Winter,28,100,3.33,20.0,0,0,0.0,0.0,1 Out of stock
+DW-HOOD-MRN-L,DW-HOOD,Fleece Hoodie,MRN,L,Men,Winter,20,67,2.23,28.0,22,100,9.9,54.7,3 Low
+DW-HOOD-MRN-XL,DW-HOOD,Fleece Hoodie,MRN,XL,Men,Winter,11,47,1.57,0.0,98,0,62.4,62.4,5 Excess
+DW-HOOD-BLK-S,DW-HOOD,Fleece Hoodie,BLK,S,Men,Winter,16,47,1.57,46.0,61,0,38.9,38.9,4 Healthy
+DW-HOOD-BLK-M,DW-HOOD,Fleece Hoodie,BLK,M,Men,Winter,39,113,3.77,48.0,110,0,29.2,29.2,4 Healthy
+DW-HOOD-BLK-L,DW-HOOD,Fleece Hoodie,BLK,L,Men,Winter,17,73,2.43,0.0,11,0,4.5,4.5,2 Under 7 days
+DW-HOOD-BLK-XL,DW-HOOD,Fleece Hoodie,BLK,XL,Men,Winter,10,42,1.4,2.0,4,0,2.9,2.9,2 Under 7 days
+DW-SHT-BLK-S,DW-SHT,Running Shorts,BLK,S,Men,Summer,4,24,0.8,-29.0,1,0,1.3,1.3,2 Under 7 days
+DW-SHT-BLK-M,DW-SHT,Running Shorts,BLK,M,Men,Summer,16,64,2.13,7.0,23,300,10.8,151.6,3 Low
+DW-SHT-BLK-L,DW-SHT,Running Shorts,BLK,L,Men,Summer,14,60,2.0,0.0,37,0,18.5,18.5,4 Healthy
+DW-SHT-BLK-XL,DW-SHT,Running Shorts,BLK,XL,Men,Summer,6,21,0.7,22.0,6,0,8.6,8.6,3 Low
+DW-SHT-BLU-S,DW-SHT,Running Shorts,BLU,S,Men,Summer,4,27,0.9,-37.0,0,0,0.0,0.0,1 Out of stock
+DW-SHT-BLU-M,DW-SHT,Running Shorts,BLU,M,Men,Summer,15,79,2.63,-19.0,153,0,58.2,58.2,5 Excess
+DW-SHT-BLU-L,DW-SHT,Running Shorts,BLU,L,Men,Summer,11,67,2.23,-30.0,46,0,20.6,20.6,4 Healthy
+DW-SHT-BLU-XL,DW-SHT,Running Shorts,BLU,XL,Men,Summer,3,24,0.8,-46.0,74,0,92.5,92.5,5 Excess
+DW-TNK-PNK-S,DW-TNK,Tank Top,PNK,S,Women,Summer,3,17,0.57,-24.0,37,0,64.9,64.9,5 Excess
+DW-TNK-PNK-M,DW-TNK,Tank Top,PNK,M,Women,Summer,5,48,1.6,-55.0,48,0,30.0,30.0,4 Healthy
+DW-TNK-PNK-L,DW-TNK,Tank Top,PNK,L,Women,Summer,13,48,1.6,16.0,110,0,68.8,68.8,5 Excess
+DW-TNK-PNK-XL,DW-TNK,Tank Top,PNK,XL,Women,Summer,3,15,0.5,-14.0,38,0,76.0,76.0,5 Excess
+DW-TNK-WHT-S,DW-TNK,Tank Top,WHT,S,Women,Summer,6,15,0.5,71.0,12,0,24.0,24.0,4 Healthy
+DW-TNK-WHT-M,DW-TNK,Tank Top,WHT,M,Women,Summer,9,41,1.37,-6.0,126,0,92.0,92.0,5 Excess
+DW-TNK-WHT-L,DW-TNK,Tank Top,WHT,L,Women,Summer,8,48,1.6,-29.0,14,200,8.8,133.8,3 Low
+DW-TNK-WHT-XL,DW-TNK,Tank Top,WHT,XL,Women,Summer,4,25,0.83,-31.0,0,0,0.0,0.0,1 Out of stock

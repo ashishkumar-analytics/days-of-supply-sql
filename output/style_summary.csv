@@ -1,0 +1,7 @@
+style,style_name,season,skus,qty_30d,avg_daily_30d,stock_qty,pending_qty,days_of_supply,skus_at_risk
+DW-POLO,Polo T-Shirt,All,8,463,15.4,220,750,14.3,5
+DW-HOOD,Fleece Hoodie,Winter,8,527,17.6,322,100,18.3,3
+DW-SHT,Running Shorts,Summer,8,366,12.2,340,300,27.9,2
+DW-TSH,Cotton T-Shirt,All,8,761,25.4,765,150,30.2,2
+DW-TRK,Track Pants,Winter,8,906,30.2,1274,800,42.2,0
+DW-TNK,Tank Top,Summer,8,257,8.6,385,200,44.9,1

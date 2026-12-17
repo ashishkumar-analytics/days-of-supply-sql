@@ -1,0 +1,3 @@
+po_id,sku,issued_date,pending_qty,stock_qty,avg_daily_30d,days_of_supply,stock_status,suggestion
+PO-1002,DW-TRK-GRY-S,2026-11-21,250,281,1.5,187.3,Excess,Already 187 days of stock: reduce or delay
+PO-1006,DW-TSH-WHT-M,2026-11-23,150,85,0.0,,No sales,No sales in 30 days: hold or cancel
